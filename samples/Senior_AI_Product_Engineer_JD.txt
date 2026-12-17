@@ -1,0 +1,38 @@
+Role: Senior AI Product Engineer
+Department: Engineering & Product
+Seniority: Senior - IC
+Employment Type: Full-time
+Location: Hybrid - Chennai / Remote
+
+About the Role
+We are seeking a Senior AI Product Engineer with 5+ years of experience designing and shipping production B2B SaaS web applications and LLM-powered workflows.
+
+Must-Have Skills
+- Python
+- FastAPI
+- React
+- TypeScript
+- PostgreSQL
+- LLM
+- REST API
+
+Nice-to-Have Skills
+- Docker
+- AWS
+- Tailwind CSS
+- CI/CD
+
+Responsibilities
+- Architect backend APIs in Python and FastAPI backed by PostgreSQL.
+- Build responsive, explainable frontend workflows in React and TypeScript.
+- Design structured LLM extraction and validation pipelines with deterministic business logic.
+- Partner with product and design to turn ambiguous user needs into reliable workflows.
+
+Education Requirements
+Bachelor's degree in Computer Science, Engineering, or equivalent practical experience.
+
+Domain Knowledge
+B2B SaaS, AI / ML, Developer Tools
+
+Important Constraints
+Hybrid Chennai or Remote with overlap in IST business hours; production shipping track record required.
